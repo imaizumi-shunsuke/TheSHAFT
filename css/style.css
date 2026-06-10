@@ -78,35 +78,81 @@ body {
 
 /* ============================================================
    シーン共通
+   アートはシーン先頭の sticky 全画面レイヤー。
+   長文はその上をスクロールで流れる（シネマティック背景）。
+   後から AI 生成画像に差し替える場合は .art 内に
+   <img> / background-image を置くだけでよい。
    ============================================================ */
 .scene {
   position: relative;
   min-height: 100svh;
   scroll-snap-align: start;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
+  overflow: clip; /* hidden だと sticky が無効になる */
 }
 
-.scene.tall          { min-height: 150svh; }
-.scene.tall-silence  { min-height: 170svh; }
+.scene.tall-silence { min-height: 170svh; }
 
 .art {
-  position: absolute;
-  inset: 0;
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  margin-bottom: -100svh; /* 後続コンテンツを重ねる */
   pointer-events: none;
 }
 .art svg { width: 100%; height: 100%; display: block; }
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, transparent 52%, rgba(0, 0, 0, .55) 100%);
+}
 
 .content {
   position: relative;
   z-index: 2;
   width: 100%;
   max-width: 34rem;
-  padding: 5rem 1.4rem 5rem 1.6rem;
+  margin: 0 auto;
+  padding: 16svh 1.4rem 20svh 1.6rem;
   padding-right: calc(1.4rem + 2.2rem); /* 深度ゲージ分の逃げ */
 }
+.content.centered {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 6svh;
+  padding-bottom: 6svh;
+}
+
+/* シーン見出し（章番号＋深度キャプション） */
+.scene-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1em;
+  margin-bottom: 3.2em;
+  padding-bottom: .7em;
+  border-bottom: 1px solid rgba(232, 230, 225, .16);
+}
+.scene-head .ch {
+  font-family: var(--font-sans);
+  font-size: .72rem;
+  letter-spacing: .28em;
+  color: var(--ink-dim);
+}
+.scene-head .dep {
+  font-family: var(--font-mono);
+  font-size: .58rem;
+  letter-spacing: .14em;
+  color: rgba(232, 230, 225, .42);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.light-scene .scene-head { border-color: rgba(20, 22, 26, .25); }
+.light-scene .scene-head .ch  { color: rgba(20, 22, 26, .62); }
+.light-scene .scene-head .dep { color: rgba(20, 22, 26, .48); }
 
 .prose {
   font-size: clamp(1.0rem, 4.6vw, 1.25rem);
@@ -117,6 +163,12 @@ body {
 .prose:last-child { margin-bottom: 0; }
 .prose.dim    { color: var(--ink-dim); }
 .prose.strong { font-family: var(--font-sans); font-weight: 700; font-size: clamp(1.15rem, 5.4vw, 1.5rem); }
+.prose.comic  { font-family: var(--font-sans); font-weight: 400; line-height: 1.95; }
+.prose em {
+  font-style: normal;
+  -webkit-text-emphasis: filled dot;
+  text-emphasis: filled dot; /* 傍点 */
+}
 
 .light-scene { color: var(--ink-dark); }
 .light-scene .prose { text-shadow: none; }
@@ -382,7 +434,6 @@ body {
   transform: scale(calc(1 + var(--p, 0) * 1.6));
   transform-origin: 50% 48%;
 }
-.s02 .content { text-align: center; }
 .scene.active .pebble { animation: pebbleFall 4s ease-in 1s infinite; }
 @keyframes pebbleFall {
   0%   { transform: translateY(0);    opacity: 0; }
@@ -403,7 +454,7 @@ body {
   line-height: 2.1;
   color: var(--data-glow);
   text-shadow: 0 0 8px rgba(91, 255, 176, .35);
-  min-height: 21em;
+  min-height: 37em;
   letter-spacing: .04em;
 }
 .terminal .line { min-height: 2.1em; white-space: pre-wrap; }
@@ -423,6 +474,15 @@ body {
   animation: caretBlink 1s steps(1) infinite;
 }
 @keyframes caretBlink { 50% { opacity: 0; } }
+
+.s03 .waveform {
+  position: absolute;
+  bottom: 10svh;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  opacity: .6;
+}
 
 .scanlines {
   position: absolute;
@@ -460,16 +520,24 @@ body {
 /* ============================================================
    S04 ── 特命チーム（人物ごとに書体差）
    ============================================================ */
-.member { margin-bottom: 2.4em; }
+.member { margin-bottom: 3.2em; }
 .member h2 {
   font-size: clamp(1.05rem, 4.8vw, 1.3rem);
-  margin-bottom: .35em;
+  margin-bottom: .6em;
   letter-spacing: .06em;
 }
 .member p {
-  font-size: clamp(.92rem, 4.2vw, 1.1rem);
+  font-size: clamp(.9rem, 4vw, 1.05rem);
+  line-height: 1.95;
   color: var(--ink-dim);
   padding-left: 1em;
+  margin-bottom: .8em;
+}
+.member .member-line {
+  color: var(--ink);
+  border-left: 2px solid rgba(232, 230, 225, .3);
+  padding-left: 1em;
+  margin-left: 1em;
 }
 .member-cole   h2 { font-family: var(--font-sans); font-weight: 700; }
 .member-cole   p  { font-family: var(--font-sans); }
@@ -645,6 +713,17 @@ body {
   100% { left: 100%; opacity: 0; }
 }
 
+/* 信号比較（詩織の応答とトモシの発話が同形になる） */
+.sig-compare {
+  position: absolute;
+  bottom: 12svh;
+  left: 50%;
+  width: min(72vw, 360px);
+  height: 64px;
+  transform: translateX(-50%);
+  opacity: .75;
+}
+
 /* 理解成立の一拍（命名の行が見えたら .lit） */
 .warm-flash {
   position: absolute;
@@ -711,6 +790,29 @@ body {
    S11 ── 襲撃（全編唯一の暴れ場）
    ============================================================ */
 .s11 .rift { opacity: .85; filter: drop-shadow(0 0 10px rgba(255, 45, 45, .5)); }
+
+/* 攻撃擬態：トモシ色の偽の灯が、狩りの赤に変わる */
+.mimic-light {
+  position: absolute;
+  top: 30%;
+  left: 62%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--warm-1);
+  box-shadow: 0 0 14px 4px rgba(255, 178, 91, .8);
+  opacity: 0;
+}
+.s11.active .mimic-light { animation: mimicBlink 7s linear infinite; }
+@keyframes mimicBlink {
+  0%, 8%    { opacity: 0; background: var(--warm-1); box-shadow: 0 0 14px 4px rgba(255, 178, 91, .8); }
+  10%, 14%  { opacity: 1; }
+  16%       { opacity: 0; }
+  20%, 24%  { opacity: 1; }
+  26%, 58%  { opacity: 0; }
+  60%, 65%  { opacity: 1; background: var(--danger); box-shadow: 0 0 16px 5px rgba(255, 45, 45, .9); }
+  67%, 100% { opacity: 0; }
+}
 .red-flash {
   position: absolute;
   inset: 0;
@@ -914,6 +1016,13 @@ body {
   width: 100%;
   height: 24svh;
 }
+.s16 .capybara { opacity: .9; }
+.s16.active .capybara { animation: capyNibble 5s ease-in-out infinite; transform-origin: 320px 96px; }
+@keyframes capyNibble {
+  0%, 86%, 100% { transform: none; }
+  90%, 96%      { transform: translateY(.6px) rotate(.4deg); }
+}
+
 .final-ember {
   position: absolute;
   bottom: 30svh;
@@ -976,9 +1085,11 @@ body {
   .rain, .dust, .motes, .pebble, .pulse-dot, .breath-light,
   .scroll-hint, .core-halo, .drifting, .walkers, .walker.lead,
   .last-light, .device-blink, .glow.warm, .glow.dawn,
-  .node-tomoshi, .terminal .glow-word, .gauge-dot {
+  .node-tomoshi, .terminal .glow-word, .gauge-dot,
+  .mimic-light, .capybara {
     animation: none !important;
   }
+  .s11.active .mimic-light { opacity: .5; }
   .scene.active .breath-light { opacity: .9; }
   .scene.active .pulse-dot    { opacity: 0; }
   .js .reveal.in .title-ja    { animation: none; }
