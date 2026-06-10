@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>竪穴 / THE SHAFT ── 12,742キロメートル下に、誰かがいる。</title>
+<meta name="description" content="渋谷の竪穴を地球の裏側ブラジルまで降りていく、スクロール体験型の短編小説。読了目安 約7分。">
+<meta name="theme-color" content="#0B0D12">
+<meta property="og:title" content="竪穴 / THE SHAFT">
+<meta property="og:description" content="12,742キロメートル下に、誰かがいる。スクロールで潜る約7分の短編小説。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- 背景レイヤー（JSで色を補間） -->
+<div id="bg" aria-hidden="true"></div>
+
+<!-- 深度インジケータ（署名要素） -->
+<aside class="gauge" id="gauge" aria-hidden="true">
+  <div class="gauge-track" id="gaugeTrack">
+    <div class="gauge-glow" id="gaugeGlow"></div>
+    <div class="gauge-dot" id="gaugeDot">
+      <span class="gauge-dir" id="gaugeDir">▼</span>
+      <div class="gauge-readout">
+        <span class="gauge-label" id="gaugeLabel">深度</span>
+        <span class="gauge-value" id="gaugeValue">0.0</span>
+        <span class="gauge-unit">km</span>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<main id="story">
+
+  <!-- S01 ── 地表 -->
+  <section class="scene s01" id="s01" data-scene="01">
+    <div class="art" aria-hidden="true">
+      <svg class="crossing" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+        <g class="stripes-a" stroke="rgba(232,230,225,.30)" stroke-width="1.4">
+          <line x1="-40" y1="118" x2="440" y2="78"/><line x1="-40" y1="134" x2="440" y2="94"/>
+          <line x1="-40" y1="150" x2="440" y2="110"/><line x1="-40" y1="166" x2="440" y2="126"/>
+          <line x1="-40" y1="182" x2="440" y2="142"/><line x1="-40" y1="198" x2="440" y2="158"/>
+        </g>
+        <g class="stripes-b" stroke="rgba(232,230,225,.22)" stroke-width="1.4">
+          <line x1="118" y1="-40" x2="158" y2="440"/><line x1="134" y1="-40" x2="174" y2="440"/>
+          <line x1="150" y1="-40" x2="190" y2="440"/><line x1="166" y1="-40" x2="206" y2="440"/>
+          <line x1="182" y1="-40" x2="222" y2="440"/><line x1="198" y1="-40" x2="238" y2="440"/>
+        </g>
+        <g stroke="rgba(54,227,255,.18)" stroke-width="1">
+          <line x1="-40" y1="300" x2="440" y2="330"/><line x1="-40" y1="316" x2="440" y2="346"/>
+          <line x1="300" y1="-40" x2="270" y2="440"/><line x1="316" y1="-40" x2="286" y2="440"/>
+        </g>
+        <circle class="hole-rim" cx="200" cy="200" r="64" fill="url(#holeGrad)"/>
+        <circle cx="200" cy="200" r="64" fill="none" stroke="rgba(54,227,255,.35)" stroke-width="1"/>
+        <defs>
+          <radialGradient id="holeGrad">
+            <stop offset="0%" stop-color="#000000"/>
+            <stop offset="78%" stop-color="#000000"/>
+            <stop offset="100%" stop-color="#0B0D12"/>
+          </radialGradient>
+        </defs>
+      </svg>
+      <div class="rain"></div>
+    </div>
+    <div class="content">
+      <p class="verse vertical reveal">
+        二〇XX年、四月。<br>
+        渋谷スクランブル交差点の中心が、<br>
+        音もなく、抜け落ちた。
+      </p>
+      <header class="title-block reveal" style="--d:.6s">
+        <h1 class="title-ja">竪穴</h1>
+        <p class="title-en">THE SHAFT</p>
+        <p class="tagline">12,742キロメートル下に、誰かがいる。</p>
+      </header>
+      <p class="scroll-hint reveal" style="--d:1.4s">下へスクロール</p>
+    </div>
+  </section>
+
+  <!-- S02 ── 出現 -->
+  <section class="scene s02" id="s02" data-scene="02">
+    <div class="art" aria-hidden="true">
+      <div class="zoom-wrap">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="voidGrad">
+              <stop offset="0%" stop-color="#000000"/>
+              <stop offset="62%" stop-color="#000000"/>
+              <stop offset="92%" stop-color="#10131B"/>
+              <stop offset="100%" stop-color="#161A24"/>
+            </radialGradient>
+          </defs>
+          <g class="rays" stroke="rgba(232,230,225,.10)" stroke-width="1">
+            <line x1="200" y1="200" x2="200" y2="-60"/><line x1="200" y1="200" x2="384" y2="16"/>
+            <line x1="200" y1="200" x2="460" y2="200"/><line x1="200" y1="200" x2="384" y2="384"/>
+            <line x1="200" y1="200" x2="200" y2="460"/><line x1="200" y1="200" x2="16" y2="384"/>
+            <line x1="200" y1="200" x2="-60" y2="200"/><line x1="200" y1="200" x2="16" y2="16"/>
+          </g>
+          <circle cx="200" cy="200" r="120" fill="url(#voidGrad)"/>
+          <circle cx="200" cy="200" r="120" fill="none" stroke="rgba(232,230,225,.30)" stroke-width="1"/>
+          <circle class="pebble" cx="200" cy="120" r="2.4" fill="#E8E6E1"/>
+        </svg>
+      </div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">直径は四十六メートル。きれいな円だった。<br>
+      人が掘ったものではない。誰かが、世界をくり抜いて持ち去ったように見えた。</p>
+      <p class="prose reveal">落ちた小石は、音を返さなかった。<br>
+      街は静かになり、それから、ずっと静かなままだった。</p>
+    </div>
+  </section>
+
+  <!-- S03 ── 先遣隊の報告 -->
+  <section class="scene s03" id="s03" data-scene="03">
+    <div class="art" aria-hidden="true">
+      <div class="scanlines"></div>
+      <div class="noise"></div>
+    </div>
+    <div class="content">
+      <div class="terminal" id="terminal" aria-live="off">
+        <noscript>
+          <p>＞ 先遣隊、降下を継続。<br>＞ 深度 10,000 m 到達。<br>＞ 底面、検出されず。<br>＞ さらに、奥がある。<br><br>＞ 深部に、規則的な発光を確認。<br>＞ 自然現象に非ず。<br>＞ ──知性の、痕跡。<br><br>＞ 通信、ここで途絶。</p>
+        </noscript>
+      </div>
+      <div class="blackout" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- S04 ── 特命チーム -->
+  <section class="scene s04" id="s04" data-scene="04">
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="ropeFade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgba(232,230,225,.5)"/>
+            <stop offset="70%" stop-color="rgba(232,230,225,.16)"/>
+            <stop offset="100%" stop-color="rgba(232,230,225,0)"/>
+          </linearGradient>
+        </defs>
+        <g class="ropes" stroke="url(#ropeFade)" stroke-width="1.2">
+          <line x1="120" y1="90" x2="120" y2="600"/>
+          <line x1="200" y1="74" x2="200" y2="600"/>
+          <line x1="280" y1="90" x2="280" y2="600"/>
+        </g>
+        <g fill="none" stroke="#E8E6E1" stroke-width="1.4">
+          <path d="M120 64 l12 13 -12 13 -12 -13 z"/>
+          <circle cx="200" cy="58" r="12"/>
+          <path d="M280 64 l13 24 h-26 z"/>
+        </g>
+      </svg>
+    </div>
+    <div class="content">
+      <p class="prose reveal">三人だけが、選ばれた。</p>
+      <div class="member member-cole reveal">
+        <h2>マーカス・コール ／ 米陸軍レンジャー</h2>
+        <p>「降りる理由はいらない。降りてから考える」</p>
+      </div>
+      <div class="member member-shiori reveal">
+        <h2>結城 詩織 ／ 言語学者</h2>
+        <p>「あの光が言葉なら、聞いてみたい」</p>
+      </div>
+      <div class="member member-chen reveal">
+        <h2>陳 黎明 ／ 生物学者</h2>
+        <p>「生きているなら、記録する。最後の一行まで」</p>
+      </div>
+      <p class="prose reveal">ロープが、闇へ垂れた。</p>
+    </div>
+  </section>
+
+  <!-- S05 ── 降下開始 -->
+  <section class="scene s05 tall" id="s05" data-scene="05">
+    <div class="art" aria-hidden="true">
+      <div class="sky-coin"></div>
+      <div class="dust dust-1"></div>
+      <div class="dust dust-2"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">振り返ると、空はもう、一枚の硬貨だった。<br>
+      やがて硬貨は、針の先になり、<br>
+      針の先は、記憶になった。</p>
+      <p class="prose reveal">三人は、世界の裏地を降りていく。</p>
+    </div>
+  </section>
+
+  <!-- S06 ── 深部・廃墟の気配 -->
+  <section class="scene s06" id="s06" data-scene="06">
+    <div class="art" aria-hidden="true">
+      <svg class="ruins ruins-far" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">
+        <g fill="none" stroke="rgba(46,107,255,.28)" stroke-width="1">
+          <rect x="30" y="120" width="46" height="300"/><rect x="44" y="160" width="10" height="14"/><rect x="44" y="200" width="10" height="14"/>
+          <rect x="310" y="60" width="58" height="380"/><rect x="328" y="110" width="12" height="16"/><rect x="328" y="160" width="12" height="16"/>
+          <path d="M120 480 h40 v-18 h40 v-18 h40 v-18 h40"/>
+          <rect x="150" y="200" width="80" height="200"/>
+        </g>
+      </svg>
+      <svg class="ruins ruins-near" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">
+        <g fill="none" stroke="rgba(31,182,201,.5)" stroke-width="1.4" filter="url(#ruinGlow)">
+          <rect x="-20" y="300" width="90" height="420"/>
+          <rect x="6" y="350" width="16" height="22"/><rect x="6" y="410" width="16" height="22"/>
+          <rect x="330" y="240" width="110" height="480"/>
+          <rect x="352" y="300" width="18" height="24"/><rect x="352" y="370" width="18" height="24"/>
+          <path d="M110 700 v-60 h36 v-30 h36 v-30 h36 v-30 h36"/>
+        </g>
+        <defs><filter id="ruinGlow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="1.1" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter></defs>
+      </svg>
+      <div class="motes"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">闇は、空っぽではなかった。</p>
+      <p class="prose reveal">青い灯が、ひとりでに連なっていた。<br>
+      柱があり、階段があり、窓があった。<br>
+      ──けれど、住む者の姿はなかった。</p>
+      <p class="prose reveal">「人間より、ずっと古い」と陳が言った。<br>
+      「ここは、終わったあとの世界だ」</p>
+    </div>
+  </section>
+
+  <!-- S07 ── 遭遇 -->
+  <section class="scene s07" id="s07" data-scene="07">
+    <div class="art" aria-hidden="true">
+      <svg class="creature-outline" viewBox="0 0 200 240">
+        <path d="M100 30 c26 4 38 28 36 56 c10 8 14 22 10 36 c8 10 8 26 0 36 c2 22 -12 44 -34 50 c-8 2 -18 2 -24 0 c-22 -6 -36 -28 -34 -50 c-8 -10 -8 -26 0 -36 c-4 -14 0 -28 10 -36 c-2 -28 10 -52 36 -56 z"
+          fill="none" stroke="rgba(255,178,91,.34)" stroke-width="1"/>
+        <g fill="rgba(255,178,91,.5)">
+          <circle cx="100" cy="74" r="2.2"/><circle cx="100" cy="118" r="2.2"/><circle cx="100" cy="162" r="2.2"/>
+        </g>
+      </svg>
+      <div class="breath-light"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">そのとき、闇のひとところが、<br>
+      <span class="glow warm">《明滅した》</span>。</p>
+      <p class="prose reveal">一度。二度。間をおいて、三度。</p>
+      <p class="prose reveal">それは、こちらを見ていた。<br>
+      逃げもせず、襲いもせず、ただ──<br>
+      光で、何かを、言おうとしていた。</p>
+    </div>
+  </section>
+
+  <!-- S08 ── コミュニケーション -->
+  <section class="scene s08" id="s08" data-scene="08">
+    <div class="art" aria-hidden="true">
+      <div class="pulse-line">
+        <span class="node node-shiori"></span>
+        <span class="pulse-dot"></span>
+        <span class="node node-tomoshi"></span>
+      </div>
+      <div class="warm-flash"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">詩織は、息を合わせた。<br>
+      相手が二度光れば、二度返す。長く光れば、長く返す。</p>
+      <p class="prose reveal">規則が、少しずつほどけていく。<br>
+      光は、音になり、音は、意味の縁に触れた。</p>
+      <p class="prose reveal">最後に、それは胸のあたりを、ひとつ、長く灯した。<br>
+      ──「わたし」。たぶん、そう言った。</p>
+      <p class="prose naming reveal" id="naming">詩織はその灯に、名前をあげた。<br>
+      <span class="glow warm name-tomoshi">「トモシ」</span></p>
+    </div>
+  </section>
+
+  <!-- S09 ── 共に進む -->
+  <section class="scene s09" id="s09" data-scene="09">
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice">
+        <g stroke="rgba(46,107,255,.20)" stroke-width="1" fill="none">
+          <line x1="0" y1="40" x2="200" y2="300"/><line x1="400" y1="40" x2="200" y2="300"/>
+          <line x1="0" y1="560" x2="200" y2="300"/><line x1="400" y1="560" x2="200" y2="300"/>
+          <line x1="0" y1="180" x2="200" y2="300"/><line x1="400" y1="180" x2="200" y2="300"/>
+          <line x1="0" y1="420" x2="200" y2="300"/><line x1="400" y1="420" x2="200" y2="300"/>
+        </g>
+        <g class="walkers">
+          <circle class="walker lead" cx="200" cy="300" r="4" fill="#FFB25B"/>
+          <circle class="walker" cx="186" cy="330" r="3" fill="rgba(232,230,225,.7)"/>
+          <circle class="walker" cx="206" cy="344" r="3" fill="rgba(232,230,225,.7)"/>
+          <circle class="walker" cx="224" cy="332" r="3" fill="rgba(232,230,225,.7)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="content">
+      <p class="prose reveal">それからは、四人だった。</p>
+      <p class="prose reveal">トモシは先を歩き、危うい縁では立ち止まって光った。<br>
+      ここを通れ、と。そこは踏むな、と。</p>
+      <p class="prose reveal">言葉のほとんどは、まだ通じない。<br>
+      それでも、隣に灯があるというだけで、<br>
+      闇は、ただの闇ではなくなった。</p>
+    </div>
+  </section>
+
+  <!-- S10 ── 世界の終わり -->
+  <section class="scene s10" id="s10" data-scene="10">
+    <div class="art" aria-hidden="true">
+      <div class="dead-grid"></div>
+      <div class="last-light"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">開けた先に、それはあった。<br>
+      かつて栄え、そして終わった、ひとつの世界。</p>
+      <p class="prose reveal">無数の灯が、消えたまま並んでいた。<br>
+      トモシは、その真ん中で、ひとつだけ光っていた。</p>
+      <p class="prose reveal">詩織は気づいた。<br>
+      ──トモシは、最後の一人なのだ。<br>
+      この終わった世界に、ただ一つ残った灯。</p>
+    </div>
+  </section>
+
+  <!-- S11 ── 襲撃 -->
+  <section class="scene s11" id="s11" data-scene="11">
+    <div class="art" aria-hidden="true">
+      <svg class="rift" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice">
+        <path d="M180 0 l24 70 -38 36 50 52 -30 48 56 44 -36 58 48 50 -28 62 40 60 -20 60 30 60 h-40 l-26 -58 18 -62 -44 -54 26 -60 -50 -46 32 -56 -52 -48 34 -50 -44 -56 28 -40 z"
+          fill="rgba(122,14,18,.55)" stroke="#FF2D2D" stroke-width="1.6"/>
+        <g stroke="#FF2D2D" stroke-width="1" opacity=".6">
+          <path d="M204 140 l60 -22" fill="none"/>
+          <path d="M186 320 l-64 18" fill="none"/>
+          <path d="M226 470 l58 26" fill="none"/>
+        </g>
+      </svg>
+      <div class="red-flash"></div>
+      <div class="scanlines broken"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">灯のない場所には、灯を喰う者がいた。</p>
+      <p class="prose reveal">それは音もなく裂け目から現れ、こちらへ来た。<br>
+      コールが前に出る。<span class="shout">「下がれ──！」</span></p>
+      <p class="prose reveal">闇が、赤くえぐれた。</p>
+    </div>
+  </section>
+
+  <!-- S12 ── 犠牲 -->
+  <section class="scene s12" id="s12" data-scene="12">
+    <div class="art" aria-hidden="true">
+      <div class="tomoshi-flare"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">牙が、詩織に向いた。</p>
+      <p class="prose reveal">間に、光が割り込んだ。<br>
+      トモシだった。</p>
+      <p class="prose reveal">全身を、これまでで一番強く<span class="glow warm">《灯し》</span>て、<br>
+      それから、ゆっくりと、<br>
+      灯は、消えた。</p>
+      <p class="prose reveal">詩織は、その温度をまだ覚えている。</p>
+    </div>
+  </section>
+
+  <!-- S13 ── 喪失と前進 -->
+  <section class="scene s13 tall-silence" id="s13" data-scene="13">
+    <div class="art" aria-hidden="true">
+      <div class="ember-trace"></div>
+    </div>
+    <div class="content">
+      <div class="silence-gap" aria-hidden="true"></div>
+      <p class="prose dim reveal">しばらく、誰も動けなかった。</p>
+      <div class="silence-gap small" aria-hidden="true"></div>
+      <p class="prose dim reveal">陳が、震える手で記録を続けた。<br>
+      「……最後の、一行まで」</p>
+      <p class="prose dim reveal">詩織は、消えた灯のあった場所を、手のひらで覆った。<br>
+      そして、立ち上がった。</p>
+      <p class="prose reveal">「進もう。トモシが、開けてくれた道だ」</p>
+      <div class="silence-gap small" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- S14 ── 中心・重力反転 -->
+  <section class="scene s14 tall-silence light-scene" id="s14" data-scene="14">
+    <div class="art" aria-hidden="true">
+      <div class="core-halo"></div>
+      <span class="drifting d-diamond">◇</span>
+      <span class="drifting d-circle">○</span>
+      <span class="drifting d-triangle">△</span>
+    </div>
+    <div class="content">
+      <p class="prose reveal">やがて、落ちる感覚が、消えた。</p>
+      <div class="silence-gap small" aria-hidden="true"></div>
+      <p class="prose reveal">上も、下も、なくなった。<br>
+      三人は、地球のいちばん奥で、ただ漂っていた。</p>
+      <p class="prose strong reveal">ここから先は、降りるのではない。<br>
+      ──昇るのだ。</p>
+      <p class="prose reveal">闇の向こうに、覚えのある色が、滲み始めた。</p>
+    </div>
+  </section>
+
+  <!-- S15 ── 上昇 -->
+  <section class="scene s15 tall" id="s15" data-scene="15">
+    <div class="art" aria-hidden="true">
+      <div class="rising-light"></div>
+      <div class="dust dust-rev-1"></div>
+      <div class="dust dust-rev-2"></div>
+      <div class="device-blink"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">光は、行く手から差していた。</p>
+      <p class="prose reveal">さっきまで「底」だったものが、いつのまにか「空」になっていた。<br>
+      三人は、もう一つの空へ向かって、昇っていく。</p>
+      <p class="prose reveal">ポケットの中で、陳の端末がひとつ、淡く明滅した。<br>
+      ──トモシの、最後の光の記録だった。</p>
+    </div>
+  </section>
+
+  <!-- S16 ── ブラジル・夜明け -->
+  <section class="scene s16 light-scene" id="s16" data-scene="16">
+    <div class="art" aria-hidden="true">
+      <div class="dawn-sky"></div>
+      <div class="sun-glow"></div>
+      <svg class="horizon" viewBox="0 0 400 120" preserveAspectRatio="none">
+        <path d="M0 70 q40 -26 90 -16 q50 10 100 -8 q60 -20 120 -2 q50 14 90 0 V120 H0 z" fill="#2E6B42"/>
+        <path d="M0 96 q60 -20 130 -8 q70 12 150 -6 q70 -14 120 2 V120 H0 z" fill="#1F4A2E"/>
+      </svg>
+      <div class="final-ember"></div>
+    </div>
+    <div class="content">
+      <p class="prose reveal">穴を抜けると、朝だった。</p>
+      <p class="prose reveal">渋谷の雨はもうなく、見たことのない空が広がっていた。<br>
+      地球の、裏側。ブラジルの、夜明け。</p>
+      <p class="prose reveal">三人は、世界をまっすぐ貫いて、ここまで来た。</p>
+      <p class="prose reveal">詩織は、端末の中の小さな明滅を、空にかざした。<br>
+      「ほら、トモシ。これが、外だよ」</p>
+      <p class="prose reveal">朝の光の中で、その灯は、もう一度だけ、<span class="glow dawn">《灯った》</span>。</p>
+      <p class="prose end-mark reveal">──了。</p>
+      <footer class="footer reveal">
+        <p>渋谷からブラジルまで 12,742 km。読了お疲れさまでした。</p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<button id="nextBtn" type="button" aria-label="次のシーンへ進む">▽</button>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
