@@ -245,15 +245,26 @@
      S03 端末ログ（タイプライタ）
      ---------------------------------------------------------- */
   const LOG_LINES = [
-    { text: '＞ 先遣隊、降下を継続。' },
-    { text: '＞ 深度 10,000 m 到達。' },
+    { text: '＞ 統合深部探査司令部 ── 受信記録 04/17' },
+    { text: '＞ 先遣無人機〈アケロンII〉、降下を継続。' },
+    { text: '＞ 深度 8,000 m 通過。坑内気温 14.2°C。' },
+    { text: '＞ 注記：地温勾配（約25°C/km）と矛盾。' },
+    { text: '＞ 当深度の推定岩盤温度 220°C。' },
+    { text: '＞ 計器を点検し再送せよ。' },
+    { text: '＞ ──再送。値に変化なし。' },
+    { blank: true },
+    { text: '＞ 深度 10,000 m 到達。坑内気圧 1.03 atm。' },
+    { text: '＞ 繰り返す。計器故障ではない。' },
     { text: '＞ 底面、検出されず。' },
     { text: '＞ さらに、奥がある。' },
     { blank: true },
     { text: '＞ 深部に、規則的な発光を確認。', glow: '規則的な発光' },
+    { text: '＞ 発光周期 11.3 秒。標準偏差 0.2 秒未満。' },
+    { text: '＞ スペクトル解析：狭帯域。中心波長 591 nm。' },
     { text: '＞ 自然現象に非ず。' },
     { text: '＞ ──知性の、痕跡。' },
     { blank: true },
+    { text: '＞ 信号強度、低下。' },
     { text: '＞ 通信、ここで途絶。', pause: 1100, last: true },
   ];
 
@@ -300,11 +311,11 @@
       (function typeChar() {
         if (ci < line.text.length) {
           caret.before(document.createTextNode(line.text[ci++]));
-          setTimeout(typeChar, 42);
+          setTimeout(typeChar, 30);
         } else {
           finishLine(div, line);
           if (line.glow) div.appendChild(caret);
-          setTimeout(nextLine, line.pause || 480);
+          setTimeout(nextLine, line.pause || 380);
         }
       })();
     }
@@ -316,11 +327,21 @@
      ---------------------------------------------------------- */
   function goToScene(dir) {
     const y = scrollY;
+    const step = vh * 0.85;
     const tops = scenes.map((el) => el.offsetTop);
     let target;
-    if (dir > 0) target = tops.find((t) => t > y + 10);
-    else target = [...tops].reverse().find((t) => t < y - 10);
-    if (target === undefined) target = dir > 0 ? maxScroll : 0;
+    if (dir > 0) {
+      // 1画面弱進む。途中にシーン境界があればそこで止める
+      const nextTop = tops.find((t) => t > y + 10);
+      target = y + step;
+      if (nextTop !== undefined && nextTop < target + vh * 0.3) target = nextTop;
+      target = Math.min(target, maxScroll);
+    } else {
+      const prevTop = [...tops].reverse().find((t) => t < y - 10);
+      target = y - step;
+      if (prevTop !== undefined && prevTop > target - vh * 0.3) target = prevTop;
+      target = Math.max(target, 0);
+    }
     window.scrollTo({ top: target, behavior: reduced ? 'auto' : 'smooth' });
   }
 

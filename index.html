@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>竪穴 / THE SHAFT ── 12,742キロメートル下に、誰かがいる。</title>
-<meta name="description" content="渋谷の竪穴を地球の裏側ブラジルまで降りていく、スクロール体験型の短編小説。読了目安 約7分。">
+<meta name="description" content="渋谷の竪穴を地球の裏側ブラジルまで降りていく、スクロール体験型の長編小説。読了目安 約25分。">
 <meta name="theme-color" content="#0B0D12">
 <meta property="og:title" content="竪穴 / THE SHAFT">
-<meta property="og:description" content="12,742キロメートル下に、誰かがいる。スクロールで潜る約7分の短編小説。">
+<meta property="og:description" content="12,742キロメートル下に、誰かがいる。スクロールで潜る長編小説。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -36,37 +36,60 @@
 
 <main id="story">
 
-  <!-- S01 ── 地表 -->
+  <!-- ============================================================
+       S01 ── 地表
+       ============================================================ -->
   <section class="scene s01" id="s01" data-scene="01">
     <div class="art" aria-hidden="true">
-      <svg class="crossing" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
-        <g class="stripes-a" stroke="rgba(232,230,225,.30)" stroke-width="1.4">
-          <line x1="-40" y1="118" x2="440" y2="78"/><line x1="-40" y1="134" x2="440" y2="94"/>
-          <line x1="-40" y1="150" x2="440" y2="110"/><line x1="-40" y1="166" x2="440" y2="126"/>
-          <line x1="-40" y1="182" x2="440" y2="142"/><line x1="-40" y1="198" x2="440" y2="158"/>
-        </g>
-        <g class="stripes-b" stroke="rgba(232,230,225,.22)" stroke-width="1.4">
-          <line x1="118" y1="-40" x2="158" y2="440"/><line x1="134" y1="-40" x2="174" y2="440"/>
-          <line x1="150" y1="-40" x2="190" y2="440"/><line x1="166" y1="-40" x2="206" y2="440"/>
-          <line x1="182" y1="-40" x2="222" y2="440"/><line x1="198" y1="-40" x2="238" y2="440"/>
-        </g>
-        <g stroke="rgba(54,227,255,.18)" stroke-width="1">
-          <line x1="-40" y1="300" x2="440" y2="330"/><line x1="-40" y1="316" x2="440" y2="346"/>
-          <line x1="300" y1="-40" x2="270" y2="440"/><line x1="316" y1="-40" x2="286" y2="440"/>
-        </g>
-        <circle class="hole-rim" cx="200" cy="200" r="64" fill="url(#holeGrad)"/>
-        <circle cx="200" cy="200" r="64" fill="none" stroke="rgba(54,227,255,.35)" stroke-width="1"/>
+      <svg class="cityline" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">
         <defs>
+          <linearGradient id="cityFog" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgba(11,13,18,0)"/>
+            <stop offset="100%" stop-color="rgba(11,13,18,.95)"/>
+          </linearGradient>
           <radialGradient id="holeGrad">
             <stop offset="0%" stop-color="#000000"/>
             <stop offset="78%" stop-color="#000000"/>
             <stop offset="100%" stop-color="#0B0D12"/>
           </radialGradient>
         </defs>
+        <!-- ビル群のシルエットと窓灯 -->
+        <g fill="#10141C">
+          <rect x="0" y="40" width="56" height="240"/>
+          <rect x="64" y="90" width="44" height="190"/>
+          <rect x="298" y="30" width="60" height="250"/>
+          <rect x="356" y="80" width="44" height="200"/>
+        </g>
+        <g fill="rgba(54,227,255,.30)">
+          <rect x="10" y="60" width="5" height="7"/><rect x="24" y="84" width="5" height="7"/>
+          <rect x="38" y="120" width="5" height="7"/><rect x="74" y="110" width="5" height="7"/>
+          <rect x="90" y="150" width="5" height="7"/><rect x="312" y="56" width="5" height="7"/>
+          <rect x="330" y="96" width="5" height="7"/><rect x="344" y="140" width="5" height="7"/>
+          <rect x="366" y="104" width="5" height="7"/><rect x="382" y="150" width="5" height="7"/>
+        </g>
+        <g fill="rgba(255,61,127,.22)">
+          <rect x="4" y="44" width="48" height="3"/>
+          <rect x="302" y="34" width="52" height="3"/>
+        </g>
+        <!-- スクランブル交差点（俯瞰の縞） -->
+        <g class="stripes-a" stroke="rgba(232,230,225,.28)" stroke-width="1.4">
+          <line x1="-40" y1="378" x2="440" y2="338"/><line x1="-40" y1="394" x2="440" y2="354"/>
+          <line x1="-40" y1="410" x2="440" y2="370"/><line x1="-40" y1="426" x2="440" y2="386"/>
+          <line x1="-40" y1="442" x2="440" y2="402"/><line x1="-40" y1="458" x2="440" y2="418"/>
+        </g>
+        <g class="stripes-b" stroke="rgba(232,230,225,.20)" stroke-width="1.4">
+          <line x1="118" y1="260" x2="158" y2="700"/><line x1="134" y1="260" x2="174" y2="700"/>
+          <line x1="150" y1="260" x2="190" y2="700"/><line x1="166" y1="260" x2="206" y2="700"/>
+          <line x1="182" y1="260" x2="222" y2="700"/><line x1="198" y1="260" x2="238" y2="700"/>
+        </g>
+        <circle class="hole-rim" cx="200" cy="430" r="64" fill="url(#holeGrad)"/>
+        <circle cx="200" cy="430" r="64" fill="none" stroke="rgba(54,227,255,.35)" stroke-width="1"/>
+        <rect x="0" y="430" width="400" height="270" fill="url(#cityFog)"/>
       </svg>
       <div class="rain"></div>
+      <div class="vignette"></div>
     </div>
-    <div class="content">
+    <div class="content centered">
       <p class="verse vertical reveal">
         二〇XX年、四月。<br>
         渋谷スクランブル交差点の中心が、<br>
@@ -81,7 +104,9 @@
     </div>
   </section>
 
-  <!-- S02 ── 出現 -->
+  <!-- ============================================================
+       S02 ── 出現
+       ============================================================ -->
   <section class="scene s02" id="s02" data-scene="02">
     <div class="art" aria-hidden="true">
       <div class="zoom-wrap">
@@ -100,37 +125,67 @@
             <line x1="200" y1="200" x2="200" y2="460"/><line x1="200" y1="200" x2="16" y2="384"/>
             <line x1="200" y1="200" x2="-60" y2="200"/><line x1="200" y1="200" x2="16" y2="16"/>
           </g>
+          <circle cx="200" cy="200" r="168" fill="none" stroke="rgba(232,230,225,.07)" stroke-width="1"/>
+          <circle cx="200" cy="200" r="144" fill="none" stroke="rgba(232,230,225,.10)" stroke-width="1"/>
           <circle cx="200" cy="200" r="120" fill="url(#voidGrad)"/>
           <circle cx="200" cy="200" r="120" fill="none" stroke="rgba(232,230,225,.30)" stroke-width="1"/>
           <circle class="pebble" cx="200" cy="120" r="2.4" fill="#E8E6E1"/>
         </svg>
       </div>
+      <div class="vignette"></div>
     </div>
     <div class="content">
-      <p class="prose reveal">直径は四十六メートル。きれいな円だった。<br>
-      人が掘ったものではない。誰かが、世界をくり抜いて持ち去ったように見えた。</p>
+      <header class="scene-head reveal"><span class="ch">02 ── 出現</span><span class="dep">DEPTH 0 KM</span></header>
+      <p class="prose reveal">直径は四十六メートル。誤差は、計測できる限りにおいて、ゼロだった。きれいな円だった。あまりにきれいで、最初に現場へ入った測量士は「コンパスで描いたみたいだ」と言ったきり、黙ってしまった。</p>
+      <p class="prose reveal">人が掘ったものではない。爆発の痕も、掘削の屑も、騒音の記録もなかった。前日の深夜二時十一分、交差点の監視カメラはただ、路面が「無くなる」一瞬を映していた。誰かが、世界をくり抜いて持ち去ったように見えた。</p>
+      <p class="prose reveal">縁の断面は、ガラスのように滑らかだった。アスファルトも、その下の砂礫も、水道管の鉄も、光ファイバーの束も、すべて同じ平滑な面で断ち切られていた。地質学者は「ガラス化（ヴィトリフィケーション）」と呼んだが、ガラス化に必要な熱の痕跡は、どこにもなかった。</p>
+      <p class="prose reveal">音響測深機は、底からの反射を返さなかった。レーザー測距も、ミューオン・トモグラフィも、答えは同じだった。──測定限界以深。</p>
+      <p class="prose reveal">三日後、地球の裏側から外信が届いた。ブラジル、アマゾナス州の熱帯雨林のただ中に、同じ直径の、同じ真円の穴。二つの穴の座標を結ぶ直線は、誤差数メートルで地球の中心を通った。</p>
       <p class="prose reveal">落ちた小石は、音を返さなかった。<br>
       街は静かになり、それから、ずっと静かなままだった。</p>
     </div>
   </section>
 
-  <!-- S03 ── 先遣隊の報告 -->
+  <!-- ============================================================
+       S03 ── 先遣隊の報告
+       ============================================================ -->
   <section class="scene s03" id="s03" data-scene="03">
     <div class="art" aria-hidden="true">
+      <svg class="waveform" viewBox="0 0 400 80" preserveAspectRatio="none">
+        <path d="M0 40 L30 40 36 18 42 62 48 40 90 40 96 30 102 50 108 40 170 40 176 8 184 72 192 40 260 40 266 34 272 46 278 40 400 40"
+          fill="none" stroke="rgba(91,255,176,.4)" stroke-width="1"/>
+      </svg>
       <div class="scanlines"></div>
       <div class="noise"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">03 ── 先遣隊の報告</span><span class="dep">DEPTH 10 KM</span></header>
       <div class="terminal" id="terminal" aria-live="off">
         <noscript>
-          <p>＞ 先遣隊、降下を継続。<br>＞ 深度 10,000 m 到達。<br>＞ 底面、検出されず。<br>＞ さらに、奥がある。<br><br>＞ 深部に、規則的な発光を確認。<br>＞ 自然現象に非ず。<br>＞ ──知性の、痕跡。<br><br>＞ 通信、ここで途絶。</p>
+          <p>＞ 統合深部探査司令部 ── 受信記録 04/17<br>
+          ＞ 先遣無人機〈アケロンII〉、降下を継続。<br>
+          ＞ 深度 8,000 m 通過。坑内気温 14.2°C。<br>
+          ＞ 注記：地温勾配（約25°C/km）と矛盾。当深度の推定岩盤温度 220°C。<br>
+          ＞ 計器を点検し再送せよ。──再送。値に変化なし。<br>
+          ＞ 深度 10,000 m 到達。坑内気圧 1.03 atm。<br>
+          ＞ 繰り返す。計器故障ではない。<br>
+          ＞ 底面、検出されず。さらに、奥がある。<br><br>
+          ＞ 深部に、規則的な発光を確認。<br>
+          ＞ 発光周期 11.3 秒。標準偏差 0.2 秒未満。<br>
+          ＞ スペクトル解析：狭帯域。中心波長 591 nm。<br>
+          ＞ 自然現象に非ず。<br>
+          ＞ ──知性の、痕跡。<br><br>
+          ＞ 信号強度、低下。<br>
+          ＞ 通信、ここで途絶。</p>
         </noscript>
       </div>
       <div class="blackout" aria-hidden="true"></div>
     </div>
   </section>
 
-  <!-- S04 ── 特命チーム -->
+  <!-- ============================================================
+       S04 ── 特命チーム
+       ============================================================ -->
   <section class="scene s04" id="s04" data-scene="04">
     <div class="art" aria-hidden="true">
       <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice">
@@ -152,41 +207,60 @@
           <path d="M280 64 l13 24 h-26 z"/>
         </g>
       </svg>
+      <div class="vignette"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">04 ── 特命チーム</span><span class="dep">DEPTH 0 KM</span></header>
+      <p class="prose reveal">無人機が全滅したあとで、人間を送るという決定は、誰の目にも狂気と映った。だが発光は「応答」していた。先遣機が照明を二回明滅させた直後、深部の光は二回、明滅を返していたのだ。機械では、その先へ進めない。</p>
       <p class="prose reveal">三人だけが、選ばれた。</p>
+
       <div class="member member-cole reveal">
-        <h2>マーカス・コール ／ 米陸軍レンジャー</h2>
-        <p>「降りる理由はいらない。降りてから考える」</p>
+        <h2>マーカス・コール（38） ／ 米陸軍レンジャー</h2>
+        <p>アフガニスタンの地下水路網で三年。崩落したトンネルから生きて出た回数は公式記録で四回、本人の記録では「数えていない」。装備重量は常にグラム単位で暗算し、無駄な言葉は装備に含めない主義。かつて、自分の判断の遅れで部下を二人、闇の中に置いてきた。以来、誰かを先に行かせることをしない。</p>
+        <p class="member-line">「降りる理由はいらない。降りてから考える」</p>
       </div>
+
       <div class="member member-shiori reveal">
-        <h2>結城 詩織 ／ 言語学者</h2>
-        <p>「あの光が言葉なら、聞いてみたい」</p>
+        <h2>結城 詩織（32） ／ 言語学者</h2>
+        <p>専門はフィールド言語学と音韻論。博士論文は琉球諸語の危機方言の記述。最後の話者だった九十四歳の漁師が亡くなる三日前まで、彼女は録音機を回し続けた。一つの言語が消えるとき、世界の切り分け方が一つ、永遠に失われる──それを看取った人間は、未知の信号の前で立ち止まれない。地球外知性との交信設計（リンコス、アレシボ信号）に関する論文が、委員会の目に留まった。</p>
+        <p class="member-line">「あの光が言葉なら、聞いてみたい」</p>
       </div>
+
       <div class="member member-chen reveal">
-        <h2>陳 黎明 ／ 生物学者</h2>
-        <p>「生きているなら、記録する。最後の一行まで」</p>
+        <h2>陳 黎明（45） ／ 生物学者</h2>
+        <p>深海化学合成生態系の研究者。熱水噴出孔のチューブワーム群集を二十年追い、太陽光に依存しない生命の系を誰よりも知る。恩師は調査航海の途中で倒れ、観察ノートは一文の途中で終わっていた。陳はその最後のページを複写して、防水ケースに入れて持ち歩いている。記録は、観察者が消えても残る。彼にとって科学とは、つまりそういうことだ。</p>
+        <p class="member-line">「生きているなら、記録する。最後の一行まで」</p>
       </div>
+
+      <p class="prose reveal">降下計画は単純で、つまり、ほとんど計画ではなかった。動力ウインチで行けるところまで。その先は、壁面のアンカーと自己確保で。ブラジル側にも回収チームが待機する──もし、貫通できるのなら。</p>
+      <p class="prose reveal">出発の朝、詩織は録音機の電池を七回確認した。陳は防水ケースを胸ポケットに入れた。コールは二人分の予備ロープを、黙って自分の背嚢に移した。</p>
       <p class="prose reveal">ロープが、闇へ垂れた。</p>
     </div>
   </section>
 
-  <!-- S05 ── 降下開始 -->
-  <section class="scene s05 tall" id="s05" data-scene="05">
+  <!-- ============================================================
+       S05 ── 降下開始
+       ============================================================ -->
+  <section class="scene s05" id="s05" data-scene="05">
     <div class="art" aria-hidden="true">
       <div class="sky-coin"></div>
       <div class="dust dust-1"></div>
       <div class="dust dust-2"></div>
     </div>
     <div class="content">
-      <p class="prose reveal">振り返ると、空はもう、一枚の硬貨だった。<br>
-      やがて硬貨は、針の先になり、<br>
-      針の先は、記憶になった。</p>
+      <header class="scene-head reveal"><span class="ch">05 ── 降下</span><span class="dep">DEPTH 0 → 2 KM</span></header>
+      <p class="prose reveal">最初の一時間で、太陽は天頂の白い円になった。振り返ると、空はもう、一枚の硬貨だった。やがて硬貨は、針の先になり、針の先は、記憶になった。</p>
+      <p class="prose reveal">坑内は、静かに物理法則を裏切り続けた。深度二キロ。岩盤温度は計算上七十度を超えるはずなのに、壁面はひんやりと冷たい。気圧計は地表とほぼ同じ一気圧を指したまま動かない。まるで穴の内側だけ、誰かが「人が通れる条件」を保っているようだった。</p>
+      <p class="prose reveal">「気に入らないな」とコールが言った。「罠は、入口が一番親切にできている」</p>
+      <p class="prose reveal">陳は壁面のサンプルを削り取りながら、別のことを考えていた。玄武岩の組成はごく普通だ。普通の岩が、普通でない切断面で、普通でない温度に保たれている。観察ノートの一行目に、彼はこう書いた。──本坑は地質構造ではない。<em>装置</em>である。</p>
+      <p class="prose reveal">詩織はヘッドランプを消してもらい、十一秒数えて、目を凝らした。まだ何も見えない。でも、どこか遠くで、何かが数を数えている気がした。</p>
       <p class="prose reveal">三人は、世界の裏地を降りていく。</p>
     </div>
   </section>
 
-  <!-- S06 ── 深部・廃墟の気配 -->
+  <!-- ============================================================
+       S06 ── 深部・廃墟の気配
+       ============================================================ -->
   <section class="scene s06" id="s06" data-scene="06">
     <div class="art" aria-hidden="true">
       <svg class="ruins ruins-far" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">
@@ -195,6 +269,7 @@
           <rect x="310" y="60" width="58" height="380"/><rect x="328" y="110" width="12" height="16"/><rect x="328" y="160" width="12" height="16"/>
           <path d="M120 480 h40 v-18 h40 v-18 h40 v-18 h40"/>
           <rect x="150" y="200" width="80" height="200"/>
+          <circle cx="200" cy="160" r="22"/>
         </g>
       </svg>
       <svg class="ruins ruins-near" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">
@@ -211,18 +286,24 @@
         </filter></defs>
       </svg>
       <div class="motes"></div>
+      <div class="vignette"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">06 ── 廃墟</span><span class="dep">DEPTH 120 KM</span></header>
+      <p class="prose reveal">降下十一日目。本来ならマントルの橄欖岩が軋んでいるはずの深さで、坑道は不意に横へ開けた。</p>
       <p class="prose reveal">闇は、空っぽではなかった。</p>
-      <p class="prose reveal">青い灯が、ひとりでに連なっていた。<br>
-      柱があり、階段があり、窓があった。<br>
-      ──けれど、住む者の姿はなかった。</p>
-      <p class="prose reveal">「人間より、ずっと古い」と陳が言った。<br>
-      「ここは、終わったあとの世界だ」</p>
+      <p class="prose reveal">青い灯が、ひとりでに連なっていた。柱があり、階段があり、窓があった。──けれど、住む者の姿はなかった。</p>
+      <p class="prose reveal">陳のライトが柱の断面を撫でる。「見ろ。成長線だ」。柱は石ではなかった。サンゴ礁やストロマトライトと同じ、生物が分泌した鉱物の積層──生物起源構造体だった。一ミリに満たない層が、数えきれないほど重なっている。「一層が一年なら、この柱一本で数千年。この都市全体なら──」彼はそこで言葉を切って、ただ層の数を記録した。</p>
+      <p class="prose reveal">光源は構造体そのものだった。壁面に埋まった無数の粒が、波長四八〇ナノメートル前後の青──深海でもっとも遠くまで届く色──で、弱く、規則正しく明滅している。「街灯だよ」と陳が言った。「持ち主のいない、点けっぱなしの」</p>
+      <p class="prose reveal">詩織は階段の手すりの高さを測った。人間の腰より、すこし低い。窓の間隔を測った。等間隔ではなく、三つごとに広い。何かの「文」のようだ、と思ってしまってから、職業病だと自分に言い聞かせた。</p>
+      <p class="prose reveal">「人間より、ずっと古い」と陳が言った。「ここは、終わったあとの世界だ」</p>
+      <p class="prose reveal">コールだけが、別のものを見ていた。階段の登り口を塞ぐように積まれた柱の残骸。内側に倒された壁。彼は小さく言った。「──これは廃墟じゃない。バリケードだ」</p>
     </div>
   </section>
 
-  <!-- S07 ── 遭遇 -->
+  <!-- ============================================================
+       S07 ── 遭遇
+       ============================================================ -->
   <section class="scene s07" id="s07" data-scene="07">
     <div class="art" aria-hidden="true">
       <svg class="creature-outline" viewBox="0 0 200 240">
@@ -233,18 +314,26 @@
         </g>
       </svg>
       <div class="breath-light"></div>
+      <div class="vignette"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">07 ── 遭遇</span><span class="dep">DEPTH 800 KM</span></header>
+      <p class="prose reveal">降下二十日目。青い街灯の都市をいくつも過ぎ、灯はしだいにまばらになり、やがて完全な闇になった。光が一つもない空間を三日進んだ。</p>
       <p class="prose reveal">そのとき、闇のひとところが、<br>
       <span class="glow warm">《明滅した》</span>。</p>
       <p class="prose reveal">一度。二度。間をおいて、三度。</p>
+      <p class="prose reveal">波長計を向けた陳の手が止まった。「五九一ナノメートル」。先遣機が最後に記録した、あの琥珀色だった。青い都市の誰でもない。これは、別の発光体だ。</p>
+      <p class="prose reveal">輪郭は、目が慣れるにつれて浮かんだ。体長はおよそ一・五メートル。左右相称ではなく、縦に連なる体節構造。各節に一対の発光器（フォトフォア）が並び、その一つひとつが、虹彩のような絞りで光量を変えられるらしい。生物発光は深海では珍しくない。だが──陳は息を呑んだ──絞りで「変調」できる発光器は、観察史上、例がない。</p>
       <p class="prose reveal">それは、こちらを見ていた。<br>
       逃げもせず、襲いもせず、ただ──<br>
       光で、何かを、言おうとしていた。</p>
+      <p class="prose reveal">コールが武器を下げたまま動かないのは、訓練のせいだった。詩織が一歩前に出たのは、訓練のせいではなかった。</p>
     </div>
   </section>
 
-  <!-- S08 ── コミュニケーション -->
+  <!-- ============================================================
+       S08 ── コミュニケーション
+       ============================================================ -->
   <section class="scene s08" id="s08" data-scene="08">
     <div class="art" aria-hidden="true">
       <div class="pulse-line">
@@ -252,21 +341,34 @@
         <span class="pulse-dot"></span>
         <span class="node node-tomoshi"></span>
       </div>
+      <svg class="sig-compare" viewBox="0 0 400 90" preserveAspectRatio="none">
+        <path d="M0 25 h40 v-14 h6 v14 h30 v-14 h6 v14 h60 v-14 h18 v14 h240" fill="none" stroke="rgba(232,230,225,.35)" stroke-width="1"/>
+        <path d="M0 70 h40 v-14 h6 v14 h30 v-14 h6 v14 h60 v-14 h18 v14 h240" fill="none" stroke="rgba(255,178,91,.55)" stroke-width="1"/>
+      </svg>
       <div class="warm-flash"></div>
+      <div class="vignette"></div>
     </div>
     <div class="content">
-      <p class="prose reveal">詩織は、息を合わせた。<br>
-      相手が二度光れば、二度返す。長く光れば、長く返す。</p>
-      <p class="prose reveal">規則が、少しずつほどけていく。<br>
-      光は、音になり、音は、意味の縁に触れた。</p>
-      <p class="prose reveal">最後に、それは胸のあたりを、ひとつ、長く灯した。<br>
+      <header class="scene-head reveal"><span class="ch">08 ── 対話</span><span class="dep">DEPTH 1,500 KM</span></header>
+      <p class="prose reveal">詩織のフィールドワークは、いつも同じ手順から始まる。相手の発話を、そのまま返すこと。模倣は、世界中のどの文化でも「敵意がない」の最初の文法だ。</p>
+      <p class="prose reveal">詩織は、息を合わせた。ヘッドランプの絞りに指をかけ、相手が二度光れば、二度返す。長く光れば、長く返す。十一秒の周期も、まねた。</p>
+      <p class="prose reveal">三時間後、最初の変化が起きた。詩織がわざと「二回」のところを「三回」で返すと、相手は明滅を止め、それから、ゆっくり三回、返してきた。模倣の単なる反射ではない。相手はこちらの「逸脱」を検知し、追従した。交互発話──ターン・テイキングの成立だった。</p>
+      <p class="prose reveal">録音機は回り続けた。六日分の発光記録が溜まったところで、詩織は解析にかかった。パルスの持続時間は連続的ではなく、「短」と「長」のきれいな二峰性に分かれた。離散的な最小単位──音素に相当する何かが、ある。短長の組み合わせは反復する塊を作り、塊の出現頻度を順位に対して両対数でプロットすると、傾きはおよそマイナス一。ジップの法則。ヒトのあらゆる自然言語が従う、あの分布だった。</p>
+      <p class="prose reveal">「意味のない信号は、こんな形にならない」と詩織は言った。「単位があって、単位の組み合わせが意味を作ってる。二重分節よ。これは──言語の骨格」</p>
+      <p class="prose reveal">問題は、意味への橋だった。記号と意味の結びつきは恣意的だ。目の前で何かを指して名づけても、それが「物」の名なのか「色」の名なのか「動作」の名なのか、論理だけでは決められない──学部の授業で習う、クワインの「ガヴァガイ問題」。だから詩織は、いちばん原始的な方法を選んだ。指差し。共同注意。同じものを、一緒に見ること。</p>
+      <p class="prose reveal">岩を照らして、ひとつの短いパルス列を送る。水を照らして、別の列を送る。相手は応えはじめた。岩。水。ロープ。灯（ひ）。十数語の、たどたどしい単語帳ができた。規則が、少しずつほどけていく。光は、音になり、音は、意味の縁に触れた。</p>
+      <p class="prose reveal">七日目の夜──地上の時計でだが──それは初めて、何も指さずに発光した。自分の胸の中央、いちばん大きな発光器を、ひとつ、長く灯した。</p>
+      <p class="prose reveal">直示（ダイクシス）。指示対象が「発話者自身」であるしるし。<br>
       ──「わたし」。たぶん、そう言った。</p>
       <p class="prose naming reveal" id="naming">詩織はその灯に、名前をあげた。<br>
       <span class="glow warm name-tomoshi">「トモシ」</span></p>
+      <p class="prose reveal">陳は記録した。《対象個体、自己指示記号を獲得済みと推定。本記録における呼称を「トモシ」とする》。書き終えてから、彼は欄外に小さく書き足した。《命名者は結城博士。良い名だと思う》。</p>
     </div>
   </section>
 
-  <!-- S09 ── 共に進む -->
+  <!-- ============================================================
+       S09 ── 共に進む
+       ============================================================ -->
   <section class="scene s09" id="s09" data-scene="09">
     <div class="art" aria-hidden="true">
       <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice">
@@ -283,35 +385,46 @@
           <circle class="walker" cx="224" cy="332" r="3" fill="rgba(232,230,225,.7)"/>
         </g>
       </svg>
+      <div class="vignette"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">09 ── 同行</span><span class="dep">DEPTH 2,600 KM</span></header>
       <p class="prose reveal">それからは、四人だった。</p>
-      <p class="prose reveal">トモシは先を歩き、危うい縁では立ち止まって光った。<br>
-      ここを通れ、と。そこは踏むな、と。</p>
-      <p class="prose reveal">言葉のほとんどは、まだ通じない。<br>
-      それでも、隣に灯があるというだけで、<br>
-      闇は、ただの闇ではなくなった。</p>
+      <p class="prose reveal">トモシは先を歩き、危うい縁では立ち止まって光った。ここを通れ、と。そこは踏むな、と。「危険」を表す急速な三連明滅は、コールがいちばん最初に覚えた単語だった。彼はそれを「いい警報音だ」と評した。コールにしては、最大級の賛辞だった。</p>
+      <p class="prose reveal">陳の観察ノートは、トモシの頁ばかり厚くなった。摂食行動：壁面の硫化物の皮膜を、腹側の触手列で削り取って食べる。深海の熱水噴出孔と同じだ。硫化水素を酸化してエネルギーを得る化学合成細菌──おそらくそれをトモシは体内に共生させている。太陽を一度も見たことのない食物連鎖。光合成ではなく、化学合成を一次生産とする生態系。地表の常識では傍流のはずのその回路が、ここでは世界の本流だった。</p>
+      <p class="prose reveal">発光の仕組みも見えてきた。発光器の生検は許されない（当然だ）が、発光時の微弱な発熱パターンから、陳はルシフェリン─ルシフェラーゼ系の酵素反応だと推定した。ホタルと同じ原理。ただし、ホタルが求愛の定型文しか光れないのに対し、トモシの発光器は虹彩状の絞りと多層の反射板で、強度・波長・持続をそれぞれ独立に変調できる。「発声器官だよ、これは」と陳は言った。「喉と舌が、光でできているんだ」</p>
+      <p class="prose reveal">夜営のたび、詩織とトモシの「授業」は続いた。語彙は百を超えた。文法も見え始めた。語順は固定ではなく、強い光の単語が「主題」になる──主題卓越型、と仮にノートに書いた。冗談のようだが、トモシは「質問」もできた。詩織のヘッドランプを指し、首をかしげるように体を傾けて、短く二回。あれは何、と。</p>
+      <p class="prose reveal">言葉のほとんどは、まだ通じない。それでも、隣に灯があるというだけで、闇は、ただの闇ではなくなった。</p>
     </div>
   </section>
 
-  <!-- S10 ── 世界の終わり -->
+  <!-- ============================================================
+       S10 ── 世界の終わり
+       ============================================================ -->
   <section class="scene s10" id="s10" data-scene="10">
     <div class="art" aria-hidden="true">
       <div class="dead-grid"></div>
       <div class="last-light"></div>
+      <div class="vignette"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">10 ── 世界の終わり</span><span class="dep">DEPTH 3,900 KM</span></header>
       <p class="prose reveal">開けた先に、それはあった。<br>
       かつて栄え、そして終わった、ひとつの世界。</p>
-      <p class="prose reveal">無数の灯が、消えたまま並んでいた。<br>
-      トモシは、その真ん中で、ひとつだけ光っていた。</p>
-      <p class="prose reveal">詩織は気づいた。<br>
-      ──トモシは、最後の一人なのだ。<br>
-      この終わった世界に、ただ一つ残った灯。</p>
+      <p class="prose reveal">天蓋まで数百メートルの大空洞に、塔と回廊が立ち並んでいた。壁面という壁面に、発光器の粒が敷き詰められている。陳が概算した。一平方メートルあたりの灯の密度、空洞の表面積──この都市は、最盛期には数十万の発光体で満ちていたはずだ。</p>
+      <p class="prose reveal">無数の灯が、消えたまま並んでいた。</p>
+      <p class="prose reveal">塔の倒れ方には、順序があった。外周の塔は古く倒れ、堆積物をかぶっている。中心部の崩壊は新しい。「外側から、内側へ」と陳が言った。「何かが、この街を外から囲んで、締め上げていった。飢饉や疫病の死に方じゃない」</p>
+      <p class="prose reveal">トモシは、その真ん中で、ひとつだけ光っていた。</p>
+      <p class="prose reveal">トモシの発光は、これまで聞いたことのない長い列だった。詩織の解析端末が、既知語を拾っていく。《灯》《たくさん》《ここ》。それから、習ったばかりの否定辞。《いま》《灯》《ない》。</p>
+      <p class="prose reveal">詩織は気づいた。──トモシは、最後の一人なのだ。この終わった世界に、ただ一つ残った灯。</p>
+      <p class="prose reveal">詩織は、九十四歳の漁師の最後の録音を思い出していた。最後の話者は、誰に向かって話すのか。応える者のいない言語を、それでも毎晩、海に向かって話していた人。彼女は端末を握りしめた。トモシ語の話者人口は、いま、一。それは言語学の用語では「危機言語」ですらない。看取りの対象だ。</p>
+      <p class="prose reveal">「記録する」と陳が言った。静かな声だった。「全部だ。最後の一行まで」</p>
     </div>
   </section>
 
-  <!-- S11 ── 襲撃 -->
+  <!-- ============================================================
+       S11 ── 襲撃
+       ============================================================ -->
   <section class="scene s11" id="s11" data-scene="11">
     <div class="art" aria-hidden="true">
       <svg class="rift" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice">
@@ -323,52 +436,76 @@
           <path d="M226 470 l58 26" fill="none"/>
         </g>
       </svg>
+      <div class="mimic-light"></div>
       <div class="red-flash"></div>
       <div class="scanlines broken"></div>
     </div>
     <div class="content">
-      <p class="prose reveal">灯のない場所には、灯を喰う者がいた。</p>
-      <p class="prose reveal">それは音もなく裂け目から現れ、こちらへ来た。<br>
-      コールが前に出る。<span class="shout">「下がれ──！」</span></p>
+      <header class="scene-head reveal"><span class="ch">11 ── 襲撃</span><span class="dep">DEPTH 5,200 KM</span></header>
+      <p class="prose reveal">死んだ都市を出て二日目に、それは始まった。</p>
+      <p class="prose reveal">前方の闇に、琥珀色の灯がひとつ、揺れた。トモシと同じ五九一ナノメートルの、温かい色。生き残りか──詩織が一歩踏み出しかけたとき、解析端末が既知語を拾った。《わたし》。</p>
+      <p class="prose reveal">違和感は、コンマ数秒遅れて来た。周期が、完璧すぎる。詩織は六日分の録音で知っていた。生きた発話には必ず「揺らぎ」がある。ヒトの声帯にジッターがあるように、トモシのパルスにも数十ミリ秒の偏差が乗る。だが前方の《わたし》には、偏差がなかった。標準偏差、ほぼゼロ。</p>
+      <p class="prose reveal">「あれは発話じゃない」と詩織は言った。声がかすれた。「──再生よ。録音の」</p>
+      <p class="prose reveal">トモシが、見たことのない発光をした。全身の発光器を最大開放した、不規則で激しい明滅。警戒どころではない。あれは悲鳴だ。同時に陳が思い当たった。チョウチンアンコウの誘引突起。ホタルのフォトゥリス属の雌が、別種の雄の求愛信号を模倣して、誘き寄せて、喰うこと。攻撃擬態。「言葉を、餌にする捕食者がいるんだ」</p>
+      <p class="prose reveal">外側から、内側へ。あの都市を締め上げたものの正体が、音もなく裂け目から現れた。</p>
+      <p class="prose reveal">体は見えない。だが熱源探知のスコープの中で、それは長く、関節が多く、速かった。可視光をほとんど出さずに狩りをする。いや──コールのスコープが、かすかな深紅の明滅を捉えた。六九〇ナノメートル。深部の生物の視物質では、ほぼ知覚できない波長。ワニトカゲギス科の深海魚が使う「私製の暗視ライト」と同じ理屈だ。こちらは見えないのに、向こうからは見えている。</p>
+      <p class="prose reveal">「照明弾を使う」とコールが言った。「目が良すぎる相手の弱点は、目が良すぎることだ」</p>
+      <p class="prose reveal">閃光。飽和した捕食者の視覚が立て直る数秒のあいだに、四人は岩稜の裂け目へ走った。背後で、《わたし》《わたし》《わたし》と、盗まれた言葉が機械のように明滅していた。詩織は走りながら、生まれて初めて、言語を憎いと思った。</p>
+      <p class="prose reveal">コールが前に出る。<span class="shout">「下がれ──！」</span></p>
       <p class="prose reveal">闇が、赤くえぐれた。</p>
     </div>
   </section>
 
-  <!-- S12 ── 犠牲 -->
+  <!-- ============================================================
+       S12 ── 犠牲
+       ============================================================ -->
   <section class="scene s12" id="s12" data-scene="12">
     <div class="art" aria-hidden="true">
       <div class="tomoshi-flare"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">12 ── 犠牲</span><span class="dep">DEPTH 5,900 KM</span></header>
+      <p class="prose reveal">照明弾は、二発しかなかった。</p>
+      <p class="prose reveal">二発目の光が尽きた瞬間、それは岩稜を回り込んでいた。学習したのだ。閃光の周期を。コールの銃口より、詩織への距離のほうが近かった。</p>
       <p class="prose reveal">牙が、詩織に向いた。</p>
       <p class="prose reveal">間に、光が割り込んだ。<br>
       トモシだった。</p>
-      <p class="prose reveal">全身を、これまでで一番強く<span class="glow warm">《灯し》</span>て、<br>
-      それから、ゆっくりと、<br>
+      <p class="prose reveal">全身を、これまでで一番強く<span class="glow warm">《灯し》</span>た。発光器という発光器を全開にした、白に近い琥珀の爆発。体内に蓄えたルシフェリンを、一度に、すべて酸化させる──蛍が一生分の光を一瞬で使うような、戻れない発光だった。</p>
+      <p class="prose reveal">捕食者の視覚は、今度こそ完全に飽和した。それは身をよじって裂け目の奥へ退いた。永遠にではないだろう。だが、十分だった。</p>
+      <p class="prose reveal">トモシの光は、それから、ゆっくりと、暗くなっていった。陳は駆け寄って、計器を当て、すぐに意味がないと悟った。化学合成生物の代謝は静かだ。蓄えを使い切った体は、もう、エネルギーを「すぐに」作れない。</p>
+      <p class="prose reveal">消えゆく明滅の、最後の数語を、詩織の端末が拾った。<br>
+      《わたし》──長い間隔──《あなた》《あなた》《あなた》。<br>
+      三回。三人ぶん。</p>
+      <p class="prose reveal">それから、ゆっくりと、<br>
       灯は、消えた。</p>
       <p class="prose reveal">詩織は、その温度をまだ覚えている。</p>
     </div>
   </section>
 
-  <!-- S13 ── 喪失と前進 -->
+  <!-- ============================================================
+       S13 ── 喪失と前進
+       ============================================================ -->
   <section class="scene s13 tall-silence" id="s13" data-scene="13">
     <div class="art" aria-hidden="true">
       <div class="ember-trace"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">13 ── 沈黙</span><span class="dep">DEPTH 6,200 KM</span></header>
       <div class="silence-gap" aria-hidden="true"></div>
       <p class="prose dim reveal">しばらく、誰も動けなかった。</p>
       <div class="silence-gap small" aria-hidden="true"></div>
-      <p class="prose dim reveal">陳が、震える手で記録を続けた。<br>
-      「……最後の、一行まで」</p>
-      <p class="prose dim reveal">詩織は、消えた灯のあった場所を、手のひらで覆った。<br>
-      そして、立ち上がった。</p>
+      <p class="prose dim reveal">陳が、震える手で記録を続けた。摂氏で測れる体温が、計器の中で少しずつ下がっていくのを、彼は最後まで記録した。恩師のノートが途切れた一文の先を、自分は書くのだと、ずっと思って生きてきた。書けた。書けてしまった。「……最後の、一行まで」</p>
+      <div class="silence-gap small" aria-hidden="true"></div>
+      <p class="prose dim reveal">詩織は端末の解析画面を、何度も巻き戻した。《わたし》《あなた》。トモシ語の記録の中で、二つの語が一つの発話に並んだのは、あれが初めてだった。語と語を組み合わせて、新しい意味を作ること。統語──文法の、最初の証拠。トモシ語の最初で最後の「文」は、彼女たちへの呼びかけだった。</p>
+      <p class="prose dim reveal">詩織は、消えた灯のあった場所を、手のひらで覆った。何も光っていない自分の手が、ばかみたいだと思った。それでも、覆った。そして、立ち上がった。</p>
       <p class="prose reveal">「進もう。トモシが、開けてくれた道だ」</p>
       <div class="silence-gap small" aria-hidden="true"></div>
     </div>
   </section>
 
-  <!-- S14 ── 中心・重力反転 -->
+  <!-- ============================================================
+       S14 ── 中心・重力反転
+       ============================================================ -->
   <section class="scene s14 tall-silence light-scene" id="s14" data-scene="14">
     <div class="art" aria-hidden="true">
       <div class="core-halo"></div>
@@ -377,8 +514,11 @@
       <span class="drifting d-triangle">△</span>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">14 ── 中心</span><span class="dep">DEPTH 6,371 KM</span></header>
       <p class="prose reveal">やがて、落ちる感覚が、消えた。</p>
       <div class="silence-gap small" aria-hidden="true"></div>
+      <p class="prose reveal">理屈は、三人とも知っていた。球殻の内側では、外側の質量が及ぼす重力は打ち消し合う──ニュートンの球殻定理。中心に近づくほど、足の下に残る「地球」は小さくなり、重力加速度はゼロへ漸近する。だが、知っていることと、体が浮くことは、別だった。</p>
+      <p class="prose reveal">本来ここは、六千ケルビンの液体の鉄が渦巻く外核のはずだった。コンパスの針は、とうに役目を放棄してただ回っていた。なのに目の前にあるのは、白に近い金色の、静かな光だけだった。穴は最後まで、物理法則に「例外」を切り続けた。</p>
       <p class="prose reveal">上も、下も、なくなった。<br>
       三人は、地球のいちばん奥で、ただ漂っていた。</p>
       <p class="prose strong reveal">ここから先は、降りるのではない。<br>
@@ -387,8 +527,10 @@
     </div>
   </section>
 
-  <!-- S15 ── 上昇 -->
-  <section class="scene s15 tall" id="s15" data-scene="15">
+  <!-- ============================================================
+       S15 ── 上昇
+       ============================================================ -->
+  <section class="scene s15" id="s15" data-scene="15">
     <div class="art" aria-hidden="true">
       <div class="rising-light"></div>
       <div class="dust dust-rev-1"></div>
@@ -396,15 +538,18 @@
       <div class="device-blink"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">15 ── 上昇</span><span class="dep">残り 4,000 KM</span></header>
       <p class="prose reveal">光は、行く手から差していた。</p>
-      <p class="prose reveal">さっきまで「底」だったものが、いつのまにか「空」になっていた。<br>
-      三人は、もう一つの空へ向かって、昇っていく。</p>
-      <p class="prose reveal">ポケットの中で、陳の端末がひとつ、淡く明滅した。<br>
-      ──トモシの、最後の光の記録だった。</p>
+      <p class="prose reveal">中心を越えた最初の一歩は、奇妙だった。体の「重さ」が、これまで来た方向へ、つまり背中のほうへ、ほんのわずかに引き戻される。さっきまで「底」だったものが、いつのまにか「空」になっていた。三人は、もう一つの空へ向かって、昇っていく。</p>
+      <p class="prose reveal">ブラジル側の回収ケーブルは、約束どおり、そこにあった。等間隔のアンカー灯が、上へ上へと点々と続いている。人工の光が、これほど優しく見えたことはなかった。</p>
+      <p class="prose reveal">登攀のあいだ、詩織はトモシ語の文法書を書き始めた。話者ゼロの言語の、最初の文法書。序文の一行目は決めてあった。《本書が記述する言語の最後の話者は、記述者たちの命の恩人である》。</p>
+      <p class="prose reveal">ポケットの中で、陳の端末がひとつ、淡く明滅した。──トモシの、最後の光の記録だった。録音データの再生インジケータが、十一秒周期で、点いて、消えた。</p>
     </div>
   </section>
 
-  <!-- S16 ── ブラジル・夜明け -->
+  <!-- ============================================================
+       S16 ── ブラジル・夜明け
+       ============================================================ -->
   <section class="scene s16 light-scene" id="s16" data-scene="16">
     <div class="art" aria-hidden="true">
       <div class="dawn-sky"></div>
@@ -412,14 +557,25 @@
       <svg class="horizon" viewBox="0 0 400 120" preserveAspectRatio="none">
         <path d="M0 70 q40 -26 90 -16 q50 10 100 -8 q60 -20 120 -2 q50 14 90 0 V120 H0 z" fill="#2E6B42"/>
         <path d="M0 96 q60 -20 130 -8 q70 12 150 -6 q70 -14 120 2 V120 H0 z" fill="#1F4A2E"/>
+        <!-- カピバラのシルエット -->
+        <g class="capybara" fill="#173823">
+          <path d="M300 96 q2 -12 14 -14 q4 -6 12 -6 q8 0 11 5 l8 1 q3 1 2 4 l-6 2 q-1 7 -8 9 l-1 7 h-5 l-1 -6 h-12 l-1 6 h-5 l-1 -7 q-6 -3 -7 -1 z"/>
+          <circle cx="332" cy="82" r="1.1" fill="#FFD9A0"/>
+        </g>
       </svg>
       <div class="final-ember"></div>
     </div>
     <div class="content">
+      <header class="scene-head reveal"><span class="ch">16 ── 夜明け</span><span class="dep">DEPTH 0 KM ── 到達</span></header>
       <p class="prose reveal">穴を抜けると、朝だった。</p>
-      <p class="prose reveal">渋谷の雨はもうなく、見たことのない空が広がっていた。<br>
-      地球の、裏側。ブラジルの、夜明け。</p>
-      <p class="prose reveal">三人は、世界をまっすぐ貫いて、ここまで来た。</p>
+      <p class="prose reveal">渋谷の雨はもうなく、見たことのない空が広がっていた。地球の、裏側。ブラジルの、夜明け。湿った緑の匂いと、鳥の声。三人は、世界をまっすぐ貫いて、ここまで来た。</p>
+      <p class="prose comic reveal">最初に三人を出迎えたのは、回収チームではなく、一頭のカピバラだった。カピバラは世界最大の齧歯類にふさわしい貫禄で三人を一瞥し、何も起きなかったという顔で草を食べ続けた。陳が反射的に観察ノートを開いたので、詩織は三週間ぶりに笑った。</p>
+      <p class="prose comic reveal">「記録するの？　それも？」<br>
+      「当然だ。……最後の一行までと言ったが、最後の一行がカピバラになるとは思わなかった」</p>
+      <p class="prose comic reveal">回収キャンプの入国審査官は、世界でいちばん困った顔をしていた。「入国経路の欄に『地球中心経由・徒歩』と書かれましても、そういうスタンプはないんですよ」。結局パスポートには、暫定措置として手書きで「VIA NÚCLEO DA TERRA（地球の中心経由）」と書き込まれた。後に世界で三冊しか存在しない記載となる。</p>
+      <p class="prose comic reveal">「自由落下なら、理論上四十二分の道のりだった」と陳が言った。重力だけで地球を貫通するトンネルを落ちると、片道はちょうど約四十二分──学部の力学の演習問題だ。「我々は三十九日かかった。演習問題に、文明の遺跡と、言語と、友人は出てこないからな」</p>
+      <p class="prose comic reveal">コールが、口を開いた。一同が振り返った。彼が自分から話すのは、襲撃の夜以来だった。「シュラスコと、ポン・デ・ケイジョと、ガラナの一番大きいやつを頼む。それから──」彼は少し考えて、付け足した。「カピバラの分の草も」。三十九日間で、彼のいちばん長い発話だった。</p>
+      <p class="prose reveal">笑い声が、朝の空気に溶けていった。それから、誰からともなく、静かになった。</p>
       <p class="prose reveal">詩織は、端末の中の小さな明滅を、空にかざした。<br>
       「ほら、トモシ。これが、外だよ」</p>
       <p class="prose reveal">朝の光の中で、その灯は、もう一度だけ、<span class="glow dawn">《灯った》</span>。</p>
